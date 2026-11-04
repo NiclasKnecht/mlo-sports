@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Lerne die Spieler von MLO Sports kennen.">
+    <title>Unsere Spieler – MLO Sports</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
+    <link rel="stylesheet" href="./assets/site.css">
+    <script src="./assets/site.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html" aria-label="MLO Sports – Startseite">
+        <span class="brand-mark">mlo</span><span class="brand-caption">SPORTS</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Hauptnavigation">
+        <a href="./index.html">Startseite</a>
+        <a aria-current="page" href="./spieler.html">Unsere Spieler</a>
+        <a href="./services.html">Unsere Services</a>
+        <a href="./agb.html">AGB</a>
+        <a href="./impressum.html">Impressum</a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menü öffnen">
+        <span></span><span></span>
+      </button>
+    </header>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Hauptnavigation" hidden>
+      <div class="mobile-menu-head">
+        <a class="brand" href="./index.html" aria-label="MLO Sports – Startseite">
+          <span class="brand-mark">mlo</span><span class="brand-caption">SPORTS</span>
+        </a>
+        <button class="menu-close" type="button" aria-label="Menü schließen">×</button>
+      </div>
+      <a href="./index.html">Startseite</a>
+      <a href="./spieler.html">Unsere Spieler</a>
+      <a href="./services.html">Unsere Services</a>
+      <a href="./agb.html">AGB</a>
+      <a href="./impressum.html">Impressum</a>
+    </nav>
+
+    <main>
+      <section class="page-intro shell">
+        <p class="eyebrow">MLO SPORTS <span>·</span> KADER</p>
+        <div class="page-intro-row">
+          <h1>Unsere<br><span>Spieler.</span></h1>
+          <p>Jeder Weg ist anders. Lerne die Spieler kennen, die wir begleiten.</p>
+        </div>
+        <label class="search-field">
+          <span class="visually-hidden">Spieler suchen</span>
+          <span aria-hidden="true">⌕</span>
+          <input id="player-search" type="search" placeholder="Spieler suchen …" autocomplete="off">
+          <span class="search-shortcut" aria-hidden="true">NAME · VEREIN</span>
+        </label>
+      </section>
+      <section class="section section-light player-section" aria-label="Spielerprofile">
+        <div class="shell">
+          <p class="result-count" id="player-count" aria-live="polite"></p>
+          <div class="player-grid" id="player-list" aria-live="polite">
+            <p class="loading-note">Spielerprofile werden geladen …</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="./index.html" aria-label="MLO Sports – Startseite">
+        <span class="brand-mark">mlo</span><span class="brand-caption">SPORTS</span>
+      </a>
+      <p>© <span data-current-year></span> MLO Sports</p>
+      <nav aria-label="Rechtliches"><a href="./agb.html">AGB</a><a href="./impressum.html">Impressum</a></nav>
+    </footer>
+  </body>
+</html>

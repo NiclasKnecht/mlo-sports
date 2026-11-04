@@ -1,0 +1,1880 @@
+{
+  "de": [
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "747921",
+      "url": "https://www.transfermarkt.de/mauro-rojas/profil/spieler/747921",
+      "name": "Mauro Rojas",
+      "fullName": null,
+      "nameInHomeCountry": "Mauro Luis Alberto Rojas Figueredo",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/747921-1686253609.png",
+      "dateOfBirth": "1997-06-21",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Limpio",
+        "country": "Paraguay"
+      },
+      "age": 29,
+      "height": 190,
+      "citizenship": [
+        "Paraguay"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Torwart",
+        "group": "Torwart",
+        "other": []
+      },
+      "foot": "rechts",
+      "shirtNumber": "#33",
+      "club": {
+        "id": "3861",
+        "name": "TuRa Harksheide",
+        "joined": "2026-07-20",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": {
+        "lastUpdated": "2025-03-14",
+        "trend": "decreased",
+        "previous": {
+          "value": 75000,
+          "date": "2024-10-16"
+        },
+        "highest": {
+          "value": 125000,
+          "date": "2023-11-15"
+        }
+      },
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "747921",
+        "transfers": [
+          {
+            "id": "6461616",
+            "clubFrom": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "3861",
+              "name": "TuRa Harksheide",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2026-07-20",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 29,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5999034",
+            "clubFrom": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2025-10-20",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 28,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5692118",
+            "clubFrom": {
+              "id": "1054",
+              "name": "Concordia Hamburg",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLHA",
+                "name": "Landesliga Hansa"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 28,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5569747",
+            "clubFrom": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "1054",
+              "name": "Concordia Hamburg",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2025-03-14",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": null,
+            "fee": null,
+            "age": 27,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4916983",
+            "clubFrom": {
+              "id": "71432",
+              "name": "Pirata FC",
+              "countryId": "133",
+              "countryName": "Peru",
+              "league": {
+                "id": "PER2",
+                "name": "Liga 2"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2024-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": 125000,
+            "fee": null,
+            "age": 26,
+            "contractUntil": "2023-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4314554",
+            "clubFrom": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "71432",
+              "name": "Pirata FC",
+              "countryId": "133",
+              "countryName": "Peru",
+              "league": {
+                "id": "PER2",
+                "name": "Liga 2"
+              }
+            },
+            "date": "2023-03-08",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "22/23",
+            "marketValue": null,
+            "fee": null,
+            "age": 25,
+            "contractUntil": "2023-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "3479609",
+            "clubFrom": {
+              "id": "79990",
+              "name": "Sportivo Luqueño U23",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2022-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 24,
+            "contractUntil": "2021-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "2815462",
+            "clubFrom": {
+              "id": "23170",
+              "name": "Club Rubio Ñu",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "clubTo": {
+              "id": "79990",
+              "name": "Sportivo Luqueño U23",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "date": "2019-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "19/20",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2018-12-31",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "1165822",
+      "url": "https://www.transfermarkt.de/onurhan-kulaksiz/profil/spieler/1165822",
+      "name": "Onurhan Kulaksiz",
+      "fullName": null,
+      "nameInHomeCountry": "Onurhan Kulaksız",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1165822-1770475865.jpg",
+      "dateOfBirth": "2005-01-11",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Hamburg",
+        "country": "Deutschland"
+      },
+      "age": 21,
+      "height": 180,
+      "citizenship": [
+        "Deutschland",
+        "Türkei"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Linksaußen",
+        "group": "Sturm",
+        "other": [
+          "Offensives Mittelfeld",
+          "Rechtsaußen"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#26",
+      "club": {
+        "id": "29049",
+        "name": "Eintracht Norderstedt II",
+        "joined": "2026-08-28",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "1165822",
+        "transfers": [
+          {
+            "id": "6544856",
+            "clubFrom": {
+              "id": "19295",
+              "name": "SV Drochtersen/Assel II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "OBLN",
+                "name": "Oberliga Niedersachsen"
+              }
+            },
+            "clubTo": {
+              "id": "29049",
+              "name": "Eintracht Norderstedt II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2026-08-28",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 306
+          },
+          {
+            "id": "6159032",
+            "clubFrom": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "clubTo": {
+              "id": "19295",
+              "name": "SV Drochtersen/Assel II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLL",
+                "name": "Landesliga Lüneburg"
+              }
+            },
+            "date": "2026-01-31",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 150
+          },
+          {
+            "id": "5762995",
+            "clubFrom": {
+              "id": "25310",
+              "name": "Niendorfer TSV II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5330551",
+            "clubFrom": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "25310",
+              "name": "Niendorfer TSV II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2024-10-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4760432",
+            "clubFrom": {
+              "id": "2319",
+              "name": "Inegölspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Vereinslos",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2023-11-15",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2024-06-30",
+            "remainingContractDays": 1323
+          },
+          {
+            "id": "4571988",
+            "clubFrom": {
+              "id": "9552",
+              "name": "HSV Barmbek-Uhlenhorst U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "2319",
+              "name": "Inegölspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "date": "2023-08-22",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "Bramfelder SV (2014-2016)",
+          "HSV Barmbek-Uhlenhorst (2016-2017)",
+          "TuS Germania Schnelsen (2018-2019)",
+          "HSV Barmbek-Uhlenhorst (2022-2023)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "1245734",
+      "url": "https://www.transfermarkt.de/ryushin-ikawa/profil/spieler/1245734",
+      "name": "Ryushin Ikawa",
+      "fullName": null,
+      "nameInHomeCountry": "居川 龍真",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1245734-1789549222.jpeg",
+      "dateOfBirth": "2005-10-04",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Tottori, Tottori",
+        "country": "Japan"
+      },
+      "age": 21,
+      "height": 175,
+      "citizenship": [
+        "Japan"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Mittelstürmer",
+        "group": "Sturm",
+        "other": [
+          "Linksaußen",
+          "Offensives Mittelfeld"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#16",
+      "club": {
+        "id": "33761",
+        "name": "Walddörfer SV",
+        "joined": "2026-08-31",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "1245734",
+        "transfers": [
+          {
+            "id": "6460221",
+            "clubFrom": {
+              "id": "7063",
+              "name": "Blau-Weiß 96 Schenefeld",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "33761",
+              "name": "Walddörfer SV",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2026-08-31",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6465723",
+            "clubFrom": {
+              "id": "36066",
+              "name": "SV Blankenese II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "7063",
+              "name": "Blau-Weiß 96 Schenefeld",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2026-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6460220",
+            "clubFrom": {
+              "id": "114536",
+              "name": "Banmel Tottori",
+              "countryId": "77",
+              "countryName": "Japan",
+              "league": {
+                "id": "JCSL",
+                "name": "Chugoku Soccer League"
+              }
+            },
+            "clubTo": {
+              "id": "36066",
+              "name": "SV Blankenese II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2025-08-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2025-12-31",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "1562148",
+      "url": "https://www.transfermarkt.de/luca-noah-dammeyer/profil/spieler/1562148",
+      "name": "Luca Noah Dammeyer",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1562148-1790960227.jpeg",
+      "dateOfBirth": "2007-11-01",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Oldenburg",
+        "country": "Deutschland"
+      },
+      "age": 19,
+      "height": 180,
+      "citizenship": [
+        "Deutschland"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Zentrales Mittelfeld",
+        "group": "Mittelfeld",
+        "other": [
+          "Defensives Mittelfeld",
+          "Offensives Mittelfeld"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#23",
+      "club": {
+        "id": "3920",
+        "name": "Blau-Weiß Papenburg",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "1562148",
+        "transfers": [
+          {
+            "id": "6388886",
+            "clubFrom": {
+              "id": "24146",
+              "name": "SV Werder Bremen U19 II",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "3920",
+              "name": "Blau-Weiß Papenburg",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "LNWE",
+                "name": "Landesliga Weser-Ems"
+              }
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "SV Werder Bremen (-2026)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "1575307",
+      "url": "https://www.transfermarkt.de/isaac-matos-picanco/profil/spieler/1575307",
+      "name": "Isaac Matos Picanco",
+      "fullName": null,
+      "nameInHomeCountry": "Isaac Matos Picanço",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1575307-1790959917.jpeg",
+      "dateOfBirth": "2008-01-08",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Fortaleza",
+        "country": "Brasilien"
+      },
+      "age": 18,
+      "height": 183,
+      "citizenship": [
+        "Brasilien",
+        "Deutschland"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Offensives Mittelfeld",
+        "group": "Mittelfeld",
+        "other": [
+          "Rechtes Mittelfeld",
+          "Linkes Mittelfeld"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#8",
+      "club": {
+        "id": "52998",
+        "name": "JFV Bremen U19",
+        "joined": "2025-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "1575307",
+        "transfers": [
+          {
+            "id": "6493952",
+            "clubFrom": {
+              "id": "55689",
+              "name": "SC Borgfeld U17",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "52998",
+              "name": "JFV Bremen U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "SC Borgfeld (-2025)",
+          "JFV Bremen (2025-2027)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:22.653872",
+      "id": "1597128",
+      "url": "https://www.transfermarkt.de/david-apaloo/profil/spieler/1597128",
+      "name": "David Apaloo",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1597128-1790960106.jpeg",
+      "dateOfBirth": "2006-10-01",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": null,
+        "country": "Italien"
+      },
+      "age": 20,
+      "height": 180,
+      "citizenship": [
+        "Italien",
+        "Deutschland"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Defensives Mittelfeld",
+        "group": "Mittelfeld",
+        "other": [
+          "Rechter Verteidiger",
+          "Linker Verteidiger"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#25",
+      "club": {
+        "id": "33742",
+        "name": "Klub Kosova",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:22.653872",
+        "id": "1597128",
+        "transfers": [
+          {
+            "id": "6672903",
+            "clubFrom": {
+              "id": "38101",
+              "name": "FFC 08 Osman Bey Moschee",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "33742",
+              "name": "Klub Kosova",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    }
+  ],
+  "en": [
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "747921",
+      "url": "https://www.transfermarkt.com/mauro-rojas/profil/spieler/747921",
+      "name": "Mauro Rojas",
+      "fullName": null,
+      "nameInHomeCountry": "Mauro Luis Alberto Rojas Figueredo",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/747921-1686253609.png",
+      "dateOfBirth": "1997-06-21",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Limpio",
+        "country": "Paraguay"
+      },
+      "age": 29,
+      "height": 190,
+      "citizenship": [
+        "Paraguay"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Goalkeeper",
+        "group": "Goalkeeper",
+        "other": []
+      },
+      "foot": "right",
+      "shirtNumber": "#33",
+      "club": {
+        "id": "3861",
+        "name": "TuRa Harksheide",
+        "joined": "2026-07-20",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": {
+        "lastUpdated": "2025-03-14",
+        "trend": "decreased",
+        "previous": {
+          "value": 75000,
+          "date": "2024-10-16"
+        },
+        "highest": {
+          "value": 125000,
+          "date": "2023-11-15"
+        }
+      },
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "747921",
+        "transfers": [
+          {
+            "id": "6461616",
+            "clubFrom": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "3861",
+              "name": "TuRa Harksheide",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2026-07-20",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 29,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5999034",
+            "clubFrom": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2025-10-20",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 28,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5692118",
+            "clubFrom": {
+              "id": "1054",
+              "name": "Concordia Hamburg",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLHA",
+                "name": "Landesliga Hansa"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 28,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5569747",
+            "clubFrom": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "1054",
+              "name": "Concordia Hamburg",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2025-03-14",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": null,
+            "fee": null,
+            "age": 27,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4916983",
+            "clubFrom": {
+              "id": "71432",
+              "name": "Pirata FC",
+              "countryId": "133",
+              "countryName": "Peru",
+              "league": {
+                "id": "PER2",
+                "name": "Liga 2"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2024-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": 125000,
+            "fee": null,
+            "age": 26,
+            "contractUntil": "2023-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4314554",
+            "clubFrom": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "71432",
+              "name": "Pirata FC",
+              "countryId": "133",
+              "countryName": "Peru",
+              "league": {
+                "id": "PER2",
+                "name": "Liga 2"
+              }
+            },
+            "date": "2023-03-08",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "22/23",
+            "marketValue": null,
+            "fee": null,
+            "age": 25,
+            "contractUntil": "2023-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "3479609",
+            "clubFrom": {
+              "id": "79990",
+              "name": "Sportivo Luqueño U23",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2022-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 24,
+            "contractUntil": "2021-12-31",
+            "remainingContractDays": null
+          },
+          {
+            "id": "2815462",
+            "clubFrom": {
+              "id": "23170",
+              "name": "Club Rubio Ñu",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "clubTo": {
+              "id": "79990",
+              "name": "Sportivo Luqueño U23",
+              "countryId": "132",
+              "countryName": "Paraguay",
+              "league": null
+            },
+            "date": "2019-01-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "19/20",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2018-12-31",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "1165822",
+      "url": "https://www.transfermarkt.com/onurhan-kulaksiz/profil/spieler/1165822",
+      "name": "Onurhan Kulaksiz",
+      "fullName": null,
+      "nameInHomeCountry": "Onurhan Kulaksız",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1165822-1770475865.jpg",
+      "dateOfBirth": "2005-01-11",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Hamburg",
+        "country": "Germany"
+      },
+      "age": 21,
+      "height": 180,
+      "citizenship": [
+        "Germany",
+        "Türkiye"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Left Winger",
+        "group": "Striker",
+        "other": [
+          "Attacking Midfield",
+          "Right Winger"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#26",
+      "club": {
+        "id": "29049",
+        "name": "Eintracht Norderstedt II",
+        "joined": "2026-08-28",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "1165822",
+        "transfers": [
+          {
+            "id": "6544856",
+            "clubFrom": {
+              "id": "19295",
+              "name": "SV Drochtersen/Assel II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "OBLN",
+                "name": "Oberliga Niedersachsen"
+              }
+            },
+            "clubTo": {
+              "id": "29049",
+              "name": "Eintracht Norderstedt II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "OBLJ",
+                "name": "Oberliga Hamburg"
+              }
+            },
+            "date": "2026-08-28",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 306
+          },
+          {
+            "id": "6159032",
+            "clubFrom": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "clubTo": {
+              "id": "19295",
+              "name": "SV Drochtersen/Assel II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLL",
+                "name": "Landesliga Lüneburg"
+              }
+            },
+            "date": "2026-01-31",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 150
+          },
+          {
+            "id": "5762995",
+            "clubFrom": {
+              "id": "25310",
+              "name": "Niendorfer TSV II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "8415",
+              "name": "Hamburger SV III",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "5330551",
+            "clubFrom": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "clubTo": {
+              "id": "25310",
+              "name": "Niendorfer TSV II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LLHM",
+                "name": "Landesliga Hammonia"
+              }
+            },
+            "date": "2024-10-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "4760432",
+            "clubFrom": {
+              "id": "2319",
+              "name": "Inegölspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "clubTo": {
+              "id": "515",
+              "name": "Without Club",
+              "countryId": "0",
+              "countryName": null,
+              "league": null
+            },
+            "date": "2023-11-15",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2024-06-30",
+            "remainingContractDays": 1323
+          },
+          {
+            "id": "4571988",
+            "clubFrom": {
+              "id": "9552",
+              "name": "HSV Barmbek-Uhlenhorst U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "2319",
+              "name": "Inegölspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "date": "2023-08-22",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "Bramfelder SV (2014-2016)",
+          "HSV Barmbek-Uhlenhorst (2016-2017)",
+          "TuS Germania Schnelsen (2018-2019)",
+          "HSV Barmbek-Uhlenhorst (2022-2023)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "1245734",
+      "url": "https://www.transfermarkt.com/ryushin-ikawa/profil/spieler/1245734",
+      "name": "Ryushin Ikawa",
+      "fullName": null,
+      "nameInHomeCountry": "居川 龍真",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1245734-1789549222.jpeg",
+      "dateOfBirth": "2005-10-04",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Tottori, Tottori",
+        "country": "Japan"
+      },
+      "age": 21,
+      "height": 175,
+      "citizenship": [
+        "Japan"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Centre-Forward",
+        "group": "Striker",
+        "other": [
+          "Left Winger",
+          "Attacking Midfield"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#16",
+      "club": {
+        "id": "33761",
+        "name": "Walddörfer SV",
+        "joined": "2026-08-31",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "1245734",
+        "transfers": [
+          {
+            "id": "6460221",
+            "clubFrom": {
+              "id": "7063",
+              "name": "Blau-Weiß 96 Schenefeld",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "33761",
+              "name": "Walddörfer SV",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2026-08-31",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6465723",
+            "clubFrom": {
+              "id": "36066",
+              "name": "SV Blankenese II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "7063",
+              "name": "Blau-Weiß 96 Schenefeld",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2026-01-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6460220",
+            "clubFrom": {
+              "id": "114536",
+              "name": "Banmel Tottori",
+              "countryId": "77",
+              "countryName": "Japan",
+              "league": {
+                "id": "JCSL",
+                "name": "Chugoku Soccer League"
+              }
+            },
+            "clubTo": {
+              "id": "36066",
+              "name": "SV Blankenese II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2025-08-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2025-12-31",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "1562148",
+      "url": "https://www.transfermarkt.com/luca-noah-dammeyer/profil/spieler/1562148",
+      "name": "Luca Noah Dammeyer",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1562148-1790960227.jpeg",
+      "dateOfBirth": "2007-11-01",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Oldenburg",
+        "country": "Germany"
+      },
+      "age": 19,
+      "height": 180,
+      "citizenship": [
+        "Germany"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Central Midfield",
+        "group": "Midfielder",
+        "other": [
+          "Defensive Midfield",
+          "Attacking Midfield"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#23",
+      "club": {
+        "id": "3920",
+        "name": "Blau-Weiß Papenburg",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "1562148",
+        "transfers": [
+          {
+            "id": "6388886",
+            "clubFrom": {
+              "id": "24146",
+              "name": "SV Werder Bremen U19 II",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "3920",
+              "name": "Blau-Weiß Papenburg",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "LNWE",
+                "name": "Landesliga Weser-Ems"
+              }
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "SV Werder Bremen (-2026)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "1575307",
+      "url": "https://www.transfermarkt.com/isaac-matos-picanco/profil/spieler/1575307",
+      "name": "Isaac Matos Picanco",
+      "fullName": null,
+      "nameInHomeCountry": "Isaac Matos Picanço",
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1575307-1790959917.jpeg",
+      "dateOfBirth": "2008-01-08",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Fortaleza",
+        "country": "Brazil"
+      },
+      "age": 18,
+      "height": 183,
+      "citizenship": [
+        "Brazil",
+        "Germany"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Attacking Midfield",
+        "group": "Midfielder",
+        "other": [
+          "Right Midfield",
+          "Left Midfield"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#8",
+      "club": {
+        "id": "52998",
+        "name": "JFV Bremen U19",
+        "joined": "2025-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "1575307",
+        "transfers": [
+          {
+            "id": "6493952",
+            "clubFrom": {
+              "id": "55689",
+              "name": "SC Borgfeld U17",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "52998",
+              "name": "JFV Bremen U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2025-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": [
+          "SC Borgfeld (-2025)",
+          "JFV Bremen (2025-2027)"
+        ]
+      }
+    },
+    {
+      "updatedAt": "2026-11-04T13:47:25.015807",
+      "id": "1597128",
+      "url": "https://www.transfermarkt.com/david-apaloo/profil/spieler/1597128",
+      "name": "David Apaloo",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1597128-1790960106.jpeg",
+      "dateOfBirth": "2006-10-01",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": null,
+        "country": "Italy"
+      },
+      "age": 20,
+      "height": 180,
+      "citizenship": [
+        "Italy",
+        "Germany"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Defensive Midfield",
+        "group": "Midfielder",
+        "other": [
+          "Right-Back",
+          "Left-Back"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#25",
+      "club": {
+        "id": "33742",
+        "name": "Klub Kosova",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": null,
+      "marketValueDetails": null,
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-04T13:47:25.015807",
+        "id": "1597128",
+        "transfers": [
+          {
+            "id": "6672903",
+            "clubFrom": {
+              "id": "38101",
+              "name": "FFC 08 Osman Bey Moschee",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "33742",
+              "name": "Klub Kosova",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 19,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    }
+  ]
+}
