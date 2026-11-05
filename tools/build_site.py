@@ -11,6 +11,7 @@ HTML_FILES = (
     "services.html",
     "agb.html",
     "impressum.html",
+    "datenschutz.html",
 )
 
 

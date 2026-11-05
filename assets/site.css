@@ -33,9 +33,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   min-height: 84px; padding: 0 max(24px, calc((100vw - var(--max-width)) / 2));
   border-bottom: 1px solid #ffffff20; background: var(--black);
 }
-.brand { display: inline-flex; flex-direction: column; width: fit-content; line-height: .8; }
-.brand-mark { font: italic 700 35px/.78 Arial, sans-serif; letter-spacing: -5px; }
-.brand-caption { margin-top: 7px; padding-left: 2px; font: 700 8px/1 Arial, sans-serif; letter-spacing: 5px; }
+.brand { display: inline-flex; flex: none; width: 92px; }
+.brand-logo { display: block; width: 100%; height: auto; }
 .desktop-nav { display: flex; align-items: center; gap: clamp(18px, 3vw, 42px); }
 .desktop-nav a, .site-footer nav a { color: #b6b6b6; font-size: 13px; transition: color .2s ease; }
 .desktop-nav a:hover, .desktop-nav a[aria-current="page"], .site-footer nav a:hover { color: var(--white); }
@@ -46,8 +45,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, summary:focus-visibl
   background: var(--black);
 }
 .mobile-menu-head { display: flex; align-items: flex-start; justify-content: space-between; padding-bottom: 34px; }
-.mobile-menu .brand-mark { font-size: 29px; }
-.mobile-menu .brand-caption { font-size: 7px; }
+.mobile-menu .brand { width: 92px; }
 .mobile-menu > a {
   display: flex; align-items: center; min-height: 68px; border-bottom: 1px solid #ffffff26;
   font: 600 22px/1.1 Arial, sans-serif;
@@ -178,9 +176,10 @@ h1, h2, .services-lead { font-family: Arial, sans-serif; }
   display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 110px;
   padding: 24px max(24px, calc((100vw - var(--max-width)) / 2)); border-top: 1px solid #ffffff20;
 }
-.brand-footer .brand-mark { font-size: 28px; }
-.brand-footer .brand-caption { font-size: 6px; letter-spacing: 4px; }
+.brand-footer { width: 80px; }
 .site-footer > p { margin: 0; color: #8b8b8b; font-size: 10px; }
+.site-credit a { color: #b6b6b6; }
+.site-credit a:hover { color: var(--white); }
 .site-footer nav { display: flex; gap: 20px; }
 .site-footer nav a { font-size: 10px; }
 
@@ -202,8 +201,6 @@ h1, h2, .services-lead { font-family: Arial, sans-serif; }
 @media (max-width: 620px) {
   .shell { width: calc(100% - 40px); }
   .site-header { min-height: 72px; padding-inline: 20px; }
-  .brand-mark { font-size: 31px; }
-  .brand-caption { margin-top: 6px; font-size: 7px; letter-spacing: 4px; }
   .hero { grid-template-columns: 1fr; gap: 32px; min-height: auto; padding-block: 62px 52px; }
   .hero h1 { font-size: clamp(52px, 14vw, 76px); }
   .hero-art { min-height: 300px; }
@@ -234,6 +231,7 @@ h1, h2, .services-lead { font-family: Arial, sans-serif; }
   .service-card h2 { font-size: 18px; }
   .site-footer { align-items: flex-start; flex-wrap: wrap; min-height: 120px; padding: 26px 20px; }
   .site-footer > p { align-self: center; margin-left: auto; }
+  .site-footer > p.site-credit { width: 100%; margin-left: 0; }
   .site-footer nav { width: 100%; }
 }
 

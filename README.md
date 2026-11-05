@@ -24,9 +24,9 @@ Adjust the paths if your API checkout or virtual environment is elsewhere.
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` builds and deploys the site when changes are pushed to `main`, or when manually started from GitHub Actions. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source.
+The workflow in `.github/workflows/pages.yml` builds and deploys the site when changes are pushed to `main`. It also refreshes player data weekly (Sunday at 06:30 UTC) and when manually started from GitHub Actions; those runs install `transfermarkt-api`, update `data/players.json`, and commit it if it changed. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source.
 
-The build publishes only the five HTML pages, `assets/`, and `data/`; it does not publish the concept PDF or the player-ID input file.
+The build publishes only the six HTML pages, `assets/`, and `data/`; it does not publish the concept PDF or the player-ID input file.
 
 ## Before publishing
 
@@ -34,4 +34,4 @@ The build publishes only the five HTML pages, `assets/`, and `data/`; it does no
 - Add the real contact email to `contactEmail` in `data/site-config.json`.
 - Use only player photos for which MLO Sports has permission. Keep approved local images in `assets/player-photos/` and map player IDs to their paths in `approvedPlayerImages`.
 - Confirm Transfermarkt's terms allow the intended use of player data and links.
-- Replace the AGB and Impressum drafts with complete, reviewed legal content. They are not ready for publication as-is.
+- Complete the marked contact and provider details in the Impressum and Datenschutzerklärung, and have both reviewed before publication. They are drafts until then.
