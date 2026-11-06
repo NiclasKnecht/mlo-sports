@@ -89,13 +89,13 @@ function makeProfileLink(player) {
 
 function makeContactAction(player, config) {
   if (!config?.contactEmail) {
-    const unavailable = makeElement("span", "button button-disabled", "Kontakt folgt");
+    const unavailable = makeElement("span", "button button-disabled", "Videomaterial anfragen");
     unavailable.setAttribute("aria-disabled", "true");
     return unavailable;
   }
 
-  const link = makeElement("a", "button button-dark", "Video anfragen");
-  const subject = encodeURIComponent(`Videoanfrage: ${player.name}`);
+  const link = makeElement("a", "button button-dark", "Videomaterial anfragen");
+  const subject = encodeURIComponent(`Videomaterial ${player.name}`);
   link.href = `mailto:${config.contactEmail}?subject=${subject}`;
   return link;
 }
@@ -108,7 +108,6 @@ function playerFacts(player) {
     ["Nationalität", player.citizenship?.join(", ") || "–"],
     ["Größe", formatHeight(player.height)],
     ["Fuß", player.foot || "–"],
-    ["Marktwert", player.marketValue ? new Intl.NumberFormat("de-DE", { style: "currency", currency: "EUR", maximumFractionDigits: 0 }).format(player.marketValue) : "–"],
   ];
   return facts;
 }
@@ -136,9 +135,16 @@ function makePlayerCard(player, index, config) {
     group.append(makeElement("dt", "", label), makeElement("dd", "", value));
     facts.append(group);
   });
+  const playingStyle = config?.playerPlayingStyles?.[player.id];
+  inner.append(facts);
+  if (typeof playingStyle === "string" && playingStyle.trim()) {
+    const style = makeElement("p", "player-playing-style");
+    style.append(makeElement("strong", "", "Spielstil / Stärken: "), document.createTextNode(playingStyle.trim()));
+    inner.append(style);
+  }
   const actions = makeElement("div", "player-actions");
   actions.append(makeContactAction(player, config), makeProfileLink(player));
-  inner.append(facts, actions);
+  inner.append(actions);
   details.append(inner);
   card.append(details);
   return card;

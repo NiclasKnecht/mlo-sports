@@ -31,7 +31,8 @@ The build publishes only the six HTML pages, `assets/`, and `data/`; it does not
 ## Before publishing
 
 - Replace the draft homepage and service copy with approved agency text.
-- Add the real contact email to `contactEmail` in `data/site-config.json`.
+- Add the real contact email to `contactEmail` in `data/site-config.json` to enable the player video-material request buttons.
+- Add MLO Sports-approved descriptions to `playerPlayingStyles` in `data/site-config.json`, keyed by player ID, to show each player's playing style and strengths. Base these on verified scouting observations; empty entries are not shown.
 - Use only player photos for which MLO Sports has permission. Keep approved local images in `assets/player-photos/` and map player IDs to their paths in `approvedPlayerImages`.
 - Confirm Transfermarkt's terms allow the intended use of player data and links.
 - Complete the marked contact and provider details in the Impressum and Datenschutzerklärung, and have both reviewed before publication. They are drafts until then.
