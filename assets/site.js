@@ -136,12 +136,17 @@ function makePlayerCard(player, index, config) {
     facts.append(group);
   });
   const playingStyle = config?.playerPlayingStyles?.[player.id];
+  const hasPlayingStyle = typeof playingStyle === "string" && playingStyle.trim();
   inner.append(facts);
-  if (typeof playingStyle === "string" && playingStyle.trim()) {
-    const style = makeElement("p", "player-playing-style");
-    style.append(makeElement("strong", "", "Spielstil / Stärken: "), document.createTextNode(playingStyle.trim()));
-    inner.append(style);
-  }
+  const style = makeElement("p", "player-playing-style");
+  style.append(
+    makeElement("strong", "", "Spielstil / Stärken: "),
+    document.createTextNode(
+      hasPlayingStyle ? playingStyle.trim() : "Noch nicht hinterlegt.",
+    ),
+  );
+  if (!hasPlayingStyle) style.classList.add("player-playing-style-empty");
+  inner.append(style);
   const actions = makeElement("div", "player-actions");
   actions.append(makeContactAction(player, config), makeProfileLink(player));
   inner.append(actions);
@@ -175,7 +180,11 @@ function renderPlayerPage() {
   const count = document.querySelector("#player-count");
   Promise.all([readPlayers(), readConfig()])
     .then(([data, config]) => {
-      const players = Array.isArray(data.de) ? data.de : [];
+      const players = Array.isArray(data.de) ? [...data.de] : [];
+      for (let index = players.length - 1; index > 0; index -= 1) {
+        const randomIndex = Math.floor(Math.random() * (index + 1));
+        [players[index], players[randomIndex]] = [players[randomIndex], players[index]];
+      }
       const render = () => {
         const query = search.value.trim().toLocaleLowerCase("de");
         const filtered = players.filter((player) =>

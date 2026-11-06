@@ -152,6 +152,7 @@ h1, h2, .services-lead { font-family: Arial, sans-serif; }
 .player-facts dd { margin: 0; overflow-wrap: anywhere; font-size: 11px; font-weight: 600; }
 .player-playing-style { margin: -2px 0 18px; color: #62625f; font-size: 11px; line-height: 1.6; }
 .player-playing-style strong { color: #222; }
+.player-playing-style-empty { color: #898985; }
 .player-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .player-actions .button { min-height: 40px; padding-inline: 13px; font-size: 10px; }
 .player-actions .text-link { align-self: center; gap: 10px; font-size: 10px; }
