@@ -1,7 +1,7 @@
 {
   "de": [
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.793813",
       "id": "747921",
       "url": "https://www.transfermarkt.de/mauro-rojas/profil/spieler/747921",
       "name": "Mauro Rojas",
@@ -59,7 +59,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.793813",
         "id": "747921",
         "transfers": [
           {
@@ -293,7 +293,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.796512",
       "id": "1165822",
       "url": "https://www.transfermarkt.de/onurhan-kulaksiz/profil/spieler/1165822",
       "name": "Onurhan Kulaksiz",
@@ -344,7 +344,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.796512",
         "id": "1165822",
         "transfers": [
           {
@@ -537,7 +537,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.796512",
       "id": "1245734",
       "url": "https://www.transfermarkt.de/ryushin-ikawa/profil/spieler/1245734",
       "name": "Ryushin Ikawa",
@@ -587,7 +587,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.796512",
         "id": "1245734",
         "transfers": [
           {
@@ -676,7 +676,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.796512",
       "id": "1562148",
       "url": "https://www.transfermarkt.de/luca-noah-dammeyer/profil/spieler/1562148",
       "name": "Luca Noah Dammeyer",
@@ -726,7 +726,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.796512",
         "id": "1562148",
         "transfers": [
           {
@@ -765,7 +765,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.796512",
       "id": "1575307",
       "url": "https://www.transfermarkt.de/isaac-matos-picanco/profil/spieler/1575307",
       "name": "Isaac Matos Picanco",
@@ -816,7 +816,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.796512",
         "id": "1575307",
         "transfers": [
           {
@@ -853,7 +853,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:22.653872",
+      "updatedAt": "2026-11-08T16:46:36.796512",
       "id": "1597128",
       "url": "https://www.transfermarkt.de/david-apaloo/profil/spieler/1597128",
       "name": "David Apaloo",
@@ -904,7 +904,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:22.653872",
+        "updatedAt": "2026-11-08T16:46:36.796512",
         "id": "1597128",
         "transfers": [
           {
@@ -936,11 +936,376 @@
         ],
         "youthClubs": []
       }
+    },
+    {
+      "updatedAt": "2026-11-08T16:46:36.796512",
+      "id": "1035767",
+      "url": "https://www.transfermarkt.de/mehmet-kaya/profil/spieler/1035767",
+      "name": "Mehmet Kaya",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1035767-1789980870.png",
+      "dateOfBirth": "2004-09-17",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Hamm",
+        "country": "Deutschland"
+      },
+      "age": 22,
+      "height": 190,
+      "citizenship": [
+        "Deutschland",
+        "Türkei"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Innenverteidiger",
+        "group": "Abwehr",
+        "other": [
+          "Defensives Mittelfeld"
+        ]
+      },
+      "foot": "rechts",
+      "shirtNumber": "#5",
+      "club": {
+        "id": "668",
+        "name": "Sportfreunde Lotte",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": 25000,
+      "marketValueDetails": {
+        "lastUpdated": "2026-09-16",
+        "trend": "increased",
+        "previous": null,
+        "highest": {
+          "value": 50000,
+          "date": "2025-06-18"
+        }
+      },
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-08T16:46:36.796512",
+        "id": "1035767",
+        "transfers": [
+          {
+            "id": "6363106",
+            "clubFrom": {
+              "id": "72999",
+              "name": "ASK Ahlen",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "668",
+              "name": "Sportfreunde Lotte",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "RLW3",
+                "name": "Regionalliga West"
+              }
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6149604",
+            "clubFrom": {
+              "id": "69593",
+              "name": "Orduspor 1967 SK",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR4C",
+                "name": "3.Lig Grup 3"
+              }
+            },
+            "clubTo": {
+              "id": "72999",
+              "name": "ASK Ahlen",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2026-01-29",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": null,
+            "remainingContractDays": 517
+          },
+          {
+            "id": "6127703",
+            "clubFrom": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "clubTo": {
+              "id": "69593",
+              "name": "Orduspor 1967 SK",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR4C",
+                "name": "3.Lig Grup 3"
+              }
+            },
+            "date": "2026-01-14",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 898
+          },
+          {
+            "id": "5863580",
+            "clubFrom": {
+              "id": "54636",
+              "name": "68 Aksarayspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "clubTo": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "date": "2026-01-05",
+            "upcoming": false,
+            "transferType": "endOfLoan",
+            "season": "25/26",
+            "marketValue": 25000,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2028-06-30",
+            "remainingContractDays": 176
+          },
+          {
+            "id": "5863579",
+            "clubFrom": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "clubTo": {
+              "id": "54636",
+              "name": "68 Aksarayspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "date": "2025-08-18",
+            "upcoming": false,
+            "transferType": "loan",
+            "season": "25/26",
+            "marketValue": 50000,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": 1047
+          },
+          {
+            "id": "5507224",
+            "clubFrom": {
+              "id": "60834",
+              "name": "Türkspor Dortmund",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "RLW3",
+                "name": "Regionalliga West"
+              }
+            },
+            "clubTo": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkei",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "date": "2025-02-07",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": 25000,
+            "fee": 10000,
+            "age": 20,
+            "contractUntil": "2028-06-30",
+            "remainingContractDays": 143
+          },
+          {
+            "id": "4423265",
+            "clubFrom": {
+              "id": "8312",
+              "name": "SC Paderborn 07 U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "AJ2",
+                "name": "A-Junioren Bundesliga West (- 23/24)"
+              }
+            },
+            "clubTo": {
+              "id": "60834",
+              "name": "Türkspor Dortmund",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "OLW3",
+                "name": "Oberliga Westfalen"
+              }
+            },
+            "date": "2023-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959803",
+            "clubFrom": {
+              "id": "11330",
+              "name": "Hammer SpVg U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "8312",
+              "name": "SC Paderborn 07 U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": {
+                "id": "AJ2",
+                "name": "A-Junioren Bundesliga West (- 23/24)"
+              }
+            },
+            "date": "2022-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "22/23",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": null,
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959804",
+            "clubFrom": {
+              "id": "43203",
+              "name": "FC Iserlohn 46/49 U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "11330",
+              "name": "Hammer SpVg U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2022-01-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": null,
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959805",
+            "clubFrom": {
+              "id": "40067",
+              "name": "Hammer SpVg U17",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "clubTo": {
+              "id": "43203",
+              "name": "FC Iserlohn 46/49 U19",
+              "countryId": "40",
+              "countryName": "Deutschland",
+              "league": null
+            },
+            "date": "2021-07-01",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 16,
+            "contractUntil": null,
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
     }
   ],
   "en": [
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "747921",
       "url": "https://www.transfermarkt.com/mauro-rojas/profil/spieler/747921",
       "name": "Mauro Rojas",
@@ -998,7 +1363,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "747921",
         "transfers": [
           {
@@ -1232,7 +1597,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "1165822",
       "url": "https://www.transfermarkt.com/onurhan-kulaksiz/profil/spieler/1165822",
       "name": "Onurhan Kulaksiz",
@@ -1283,7 +1648,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "1165822",
         "transfers": [
           {
@@ -1476,7 +1841,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "1245734",
       "url": "https://www.transfermarkt.com/ryushin-ikawa/profil/spieler/1245734",
       "name": "Ryushin Ikawa",
@@ -1526,7 +1891,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "1245734",
         "transfers": [
           {
@@ -1615,7 +1980,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "1562148",
       "url": "https://www.transfermarkt.com/luca-noah-dammeyer/profil/spieler/1562148",
       "name": "Luca Noah Dammeyer",
@@ -1665,7 +2030,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "1562148",
         "transfers": [
           {
@@ -1704,7 +2069,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "1575307",
       "url": "https://www.transfermarkt.com/isaac-matos-picanco/profil/spieler/1575307",
       "name": "Isaac Matos Picanco",
@@ -1755,7 +2120,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "1575307",
         "transfers": [
           {
@@ -1792,7 +2157,7 @@
       }
     },
     {
-      "updatedAt": "2026-11-04T13:47:25.015807",
+      "updatedAt": "2026-11-08T16:46:40.058676",
       "id": "1597128",
       "url": "https://www.transfermarkt.com/david-apaloo/profil/spieler/1597128",
       "name": "David Apaloo",
@@ -1843,7 +2208,7 @@
       },
       "outfitter": null,
       "transferHistory": {
-        "updatedAt": "2026-11-04T13:47:25.015807",
+        "updatedAt": "2026-11-08T16:46:40.058676",
         "id": "1597128",
         "transfers": [
           {
@@ -1870,6 +2235,371 @@
             "fee": null,
             "age": 19,
             "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          }
+        ],
+        "youthClubs": []
+      }
+    },
+    {
+      "updatedAt": "2026-11-08T16:46:40.058676",
+      "id": "1035767",
+      "url": "https://www.transfermarkt.com/mehmet-kaya/profil/spieler/1035767",
+      "name": "Mehmet Kaya",
+      "fullName": null,
+      "nameInHomeCountry": null,
+      "imageUrl": "https://img.a.transfermarkt.technology/portrait/big/1035767-1789980870.png",
+      "dateOfBirth": "2004-09-17",
+      "dateOfDeath": null,
+      "placeOfBirth": {
+        "city": "Hamm",
+        "country": "Germany"
+      },
+      "age": 22,
+      "height": 190,
+      "citizenship": [
+        "Germany",
+        "Türkiye"
+      ],
+      "isRetired": false,
+      "retiredSince": null,
+      "position": {
+        "main": "Centre-Back",
+        "group": "Defender",
+        "other": [
+          "Defensive Midfield"
+        ]
+      },
+      "foot": "right",
+      "shirtNumber": "#5",
+      "club": {
+        "id": "668",
+        "name": "Sportfreunde Lotte",
+        "joined": "2026-07-01",
+        "isCaptain": false,
+        "contractExpires": "2027-06-30",
+        "lastContractRenewal": null,
+        "contractOption": null,
+        "lastClubId": null,
+        "lastClubName": null
+      },
+      "nationalTeam": null,
+      "marketValue": 25000,
+      "marketValueDetails": {
+        "lastUpdated": "2026-09-16",
+        "trend": "increased",
+        "previous": null,
+        "highest": {
+          "value": 50000,
+          "date": "2025-06-18"
+        }
+      },
+      "agent": {
+        "name": "mlo sports",
+        "url": "/mlo-sports/beraterfirma/berater/16213"
+      },
+      "outfitter": null,
+      "transferHistory": {
+        "updatedAt": "2026-11-08T16:46:40.058676",
+        "id": "1035767",
+        "transfers": [
+          {
+            "id": "6363106",
+            "clubFrom": {
+              "id": "72999",
+              "name": "ASK Ahlen",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "668",
+              "name": "Sportfreunde Lotte",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "RLW3",
+                "name": "Regionalliga West"
+              }
+            },
+            "date": "2026-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "26/27",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "6149604",
+            "clubFrom": {
+              "id": "69593",
+              "name": "Orduspor 1967 SK",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR4C",
+                "name": "3.Lig Grup 3"
+              }
+            },
+            "clubTo": {
+              "id": "72999",
+              "name": "ASK Ahlen",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2026-01-29",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": null,
+            "remainingContractDays": 517
+          },
+          {
+            "id": "6127703",
+            "clubFrom": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "clubTo": {
+              "id": "69593",
+              "name": "Orduspor 1967 SK",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR4C",
+                "name": "3.Lig Grup 3"
+              }
+            },
+            "date": "2026-01-14",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "25/26",
+            "marketValue": null,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2027-06-30",
+            "remainingContractDays": 898
+          },
+          {
+            "id": "5863580",
+            "clubFrom": {
+              "id": "54636",
+              "name": "68 Aksarayspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "clubTo": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "date": "2026-01-05",
+            "upcoming": false,
+            "transferType": "endOfLoan",
+            "season": "25/26",
+            "marketValue": 25000,
+            "fee": null,
+            "age": 21,
+            "contractUntil": "2028-06-30",
+            "remainingContractDays": 176
+          },
+          {
+            "id": "5863579",
+            "clubFrom": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "clubTo": {
+              "id": "54636",
+              "name": "68 Aksarayspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR3B",
+                "name": "2.Lig Kirmizi"
+              }
+            },
+            "date": "2025-08-18",
+            "upcoming": false,
+            "transferType": "loan",
+            "season": "25/26",
+            "marketValue": 50000,
+            "fee": null,
+            "age": 20,
+            "contractUntil": "2026-06-30",
+            "remainingContractDays": 1047
+          },
+          {
+            "id": "5507224",
+            "clubFrom": {
+              "id": "60834",
+              "name": "Türkspor Dortmund",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "RLW3",
+                "name": "Regionalliga West"
+              }
+            },
+            "clubTo": {
+              "id": "2293",
+              "name": "Konyaspor",
+              "countryId": "174",
+              "countryName": "Türkiye",
+              "league": {
+                "id": "TR1",
+                "name": "Süper Lig"
+              }
+            },
+            "date": "2025-02-07",
+            "upcoming": false,
+            "transferType": "transfer",
+            "season": "24/25",
+            "marketValue": 25000,
+            "fee": 10000,
+            "age": 20,
+            "contractUntil": "2028-06-30",
+            "remainingContractDays": 143
+          },
+          {
+            "id": "4423265",
+            "clubFrom": {
+              "id": "8312",
+              "name": "SC Paderborn 07 U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "AJ2",
+                "name": "A-Junioren Bundesliga West (- 23/24)"
+              }
+            },
+            "clubTo": {
+              "id": "60834",
+              "name": "Türkspor Dortmund",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "OLW3",
+                "name": "Oberliga Westfalen"
+              }
+            },
+            "date": "2023-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "23/24",
+            "marketValue": null,
+            "fee": null,
+            "age": 18,
+            "contractUntil": "2025-06-30",
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959803",
+            "clubFrom": {
+              "id": "11330",
+              "name": "Hammer SpVg U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "8312",
+              "name": "SC Paderborn 07 U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": {
+                "id": "AJ2",
+                "name": "A-Junioren Bundesliga West (- 23/24)"
+              }
+            },
+            "date": "2022-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "22/23",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": null,
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959804",
+            "clubFrom": {
+              "id": "43203",
+              "name": "FC Iserlohn 46/49 U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "11330",
+              "name": "Hammer SpVg U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2022-01-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 17,
+            "contractUntil": null,
+            "remainingContractDays": null
+          },
+          {
+            "id": "3959805",
+            "clubFrom": {
+              "id": "40067",
+              "name": "Hammer SpVg U17",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "clubTo": {
+              "id": "43203",
+              "name": "FC Iserlohn 46/49 U19",
+              "countryId": "40",
+              "countryName": "Germany",
+              "league": null
+            },
+            "date": "2021-07-01",
+            "upcoming": false,
+            "transferType": "freeTransfer",
+            "season": "21/22",
+            "marketValue": null,
+            "fee": null,
+            "age": 16,
+            "contractUntil": null,
             "remainingContractDays": null
           }
         ],
