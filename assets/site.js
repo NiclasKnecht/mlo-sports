@@ -64,18 +64,37 @@ function approvedPhotoPath(playerId, config) {
   return typeof path === "string" && path.startsWith(IMAGE_ROOT) && !path.includes("..") ? path : "";
 }
 
-function addPlayerPhoto(avatar, player, config) {
-  const path = approvedPhotoPath(player.id, config);
-  if (path) {
-    const image = document.createElement("img");
-    image.src = path;
-    image.alt = "";
-    image.loading = "lazy";
-    image.addEventListener("error", () => image.remove(), { once: true });
-    avatar.append(image);
-  } else {
-    avatar.append(makeElement("span", "", getInitials(player.name)));
+function playerPhotoUrl(player, config) {
+  const localPath = approvedPhotoPath(player.id, config);
+  if (localPath) return localPath;
+
+  try {
+    const url = new URL(player.imageUrl);
+    return url.protocol === "https:" && url.hostname === "img.a.transfermarkt.technology"
+      ? url.href
+      : "";
+  } catch {
+    return "";
   }
+}
+
+function addPlayerPhoto(avatar, player, config) {
+  const src = playerPhotoUrl(player, config);
+  if (!src) {
+    avatar.append(makeElement("span", "", getInitials(player.name)));
+    return;
+  }
+
+  const image = document.createElement("img");
+  image.src = src;
+  image.alt = "";
+  image.loading = "lazy";
+  image.addEventListener(
+    "error",
+    () => avatar.replaceChildren(makeElement("span", "", getInitials(player.name))),
+    { once: true },
+  );
+  avatar.append(image);
 }
 
 function makeProfileLink(player) {

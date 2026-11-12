@@ -7,12 +7,89 @@ import os
 import re
 import sys
 import tempfile
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+from urllib.request import Request, urlopen
 
 from transfermarkt_api import Transfermarkt, TransfermarktError
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PLAYER_ID_PATTERN = re.compile(r"^\d+$")
+PLAYER_PROFILE_LINK_PATTERN = re.compile(r"/profil/spieler/(\d+)(?:/|$)")
+AGENCY_URL = "https://www.transfermarkt.com/mlo-sports/beraterfirma/berater/16213"
+
+
+class AgencyPageParser(HTMLParser):
+    """Collect player profile IDs and paginated agency-list links."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.player_ids: list[str] = []
+        self.page_links: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag != "a":
+            return
+
+        href = dict(attrs).get("href")
+        if not href:
+            return
+
+        player_match = PLAYER_PROFILE_LINK_PATTERN.search(href)
+        if player_match:
+            self.player_ids.append(player_match.group(1))
+        if "spieler/page/" in href:
+            self.page_links.append(href)
+
+
+def fetch_agency_player_ids(url: str) -> list[str]:
+    """Fetch unique player IDs listed on an agency page, including its other pages."""
+    agency = urlsplit(url)
+    if agency.scheme not in ("http", "https") or not agency.netloc:
+        raise ValueError(f"Invalid agency URL: {url}")
+
+    page_urls = [url]
+    visited: set[str] = set()
+    player_ids: list[str] = []
+    seen_player_ids: set[str] = set()
+
+    while page_urls:
+        page_url = page_urls.pop(0)
+        if page_url in visited:
+            continue
+        visited.add(page_url)
+
+        request = Request(
+            page_url,
+            headers={"User-Agent": "MLO-Sports player-data refresh"},
+        )
+        with urlopen(request, timeout=30) as response:
+            page = response.read().decode(
+                response.headers.get_content_charset() or "utf-8"
+            )
+
+        parser = AgencyPageParser()
+        parser.feed(page)
+        for player_id in parser.player_ids:
+            if player_id not in seen_player_ids:
+                player_ids.append(player_id)
+                seen_player_ids.add(player_id)
+
+        for page_link in parser.page_links:
+            next_url = urljoin(page_url, page_link)
+            next_page = urlsplit(next_url)
+            if (
+                next_page.scheme in ("http", "https")
+                and next_page.netloc == agency.netloc
+                and next_page.path == agency.path
+                and next_url not in visited
+            ):
+                page_urls.append(next_url)
+
+    if not player_ids:
+        raise ValueError(f"No player IDs found on agency page {url}")
+    return player_ids
 
 
 def read_player_ids(path: Path) -> list[str]:
@@ -119,8 +196,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--ids",
         type=Path,
-        default=PROJECT_ROOT / "tools" / "ids.txt",
-        help="text file with one player ID per line",
+        help="optional text file with one player ID per line (overrides the agency page)",
+    )
+    parser.add_argument(
+        "--agency-url",
+        default=AGENCY_URL,
+        help="Transfermarkt agency page to read player IDs from",
     )
     parser.add_argument(
         "--output",
@@ -135,7 +216,11 @@ def main() -> int:
     """Refresh the player data file."""
     args = parse_args()
     try:
-        player_ids = read_player_ids(args.ids)
+        player_ids = (
+            read_player_ids(args.ids)
+            if args.ids
+            else fetch_agency_player_ids(args.agency_url)
+        )
         players_by_language = read_existing_players(args.output)
         languages = ["de", "en"] if args.language == "both" else [args.language]
         players_by_language.update(asyncio.run(fetch_languages(player_ids, languages)))
