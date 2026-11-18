@@ -139,7 +139,7 @@ function makePlayerCard(player, index, config) {
   addPlayerPhoto(avatar, player, config);
 
   const description = makeElement("div", "player-summary");
-  description.append(makeElement("span", "player-index", `MLO · ${String(index + 1).padStart(2, "0")}`));
+  description.append(makeElement("span", "player-index", `mlo · ${String(index + 1).padStart(2, "0")}`));
   description.append(makeElement("span", "player-name", player.name));
   description.append(makeElement("span", "player-club", player.club?.name || "Verein offen"));
   description.append(makeElement("span", "player-position", player.position?.main || "Position auf Anfrage"));

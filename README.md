@@ -1,4 +1,4 @@
-# MLO Sports website
+# mlo sports website
 
 A German-first, mobile-first static site for GitHub Pages. It uses the player profiles in `data/players.json` and the transfer history stored with each profile.
 
@@ -20,7 +20,7 @@ The site reads the German profiles from `data/players.json`. Refresh profiles an
 PYTHONPATH=../transfermarkt-api ../transfermarkt-api/.venv/bin/python tools/fetch_players.py
 ```
 
-By default, the script reads player IDs from the MLO Sports agency page on Transfermarkt, including additional listing pages when present. `tools/ids.txt` is no longer needed for normal refreshes; pass `--ids tools/ids.txt` to use a manually maintained list instead, or `--agency-url URL` to read another agency page.
+By default, the script reads player IDs from the mlo sports agency page on Transfermarkt, including additional listing pages when present. `tools/ids.txt` is no longer needed for normal refreshes; pass `--ids tools/ids.txt` to use a manually maintained list instead, or `--agency-url URL` to read another agency page.
 
 ## GitHub Pages
 
@@ -32,7 +32,7 @@ The build publishes only the six HTML pages, `assets/`, and `data/`; it does not
 
 - Replace the draft homepage and service copy with approved agency text.
 - Add the real contact email to `contactEmail` in `data/site-config.json` to enable the player video-material request buttons.
-- Add MLO Sports-approved descriptions to `playerPlayingStyles` in `data/site-config.json`, keyed by player ID, to show each player's playing style and strengths. Base these on verified scouting observations; empty entries are not shown.
-- MLO Sports has approval for the player photos it uploaded to Transfermarkt. The site displays the photo URLs from the fetched player data automatically; optional local copies in `assets/player-photos/` can override them by mapping player IDs in `approvedPlayerImages` in `data/site-config.json`.
+- Add mlo sports-approved descriptions to `playerPlayingStyles` in `data/site-config.json`, keyed by player ID, to show each player's playing style and strengths. Base these on verified scouting observations; empty entries are not shown.
+- mlo sports has approval for the player photos it uploaded to Transfermarkt. The site displays the photo URLs from the fetched player data automatically; optional local copies in `assets/player-photos/` can override them by mapping player IDs in `approvedPlayerImages` in `data/site-config.json`.
 - Confirm Transfermarkt's terms allow the intended use of player data and links.
 - Complete the marked contact and provider details in the Impressum and Datenschutzerklärung, and have both reviewed before publication. They are drafts until then.
