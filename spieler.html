@@ -7,8 +7,8 @@
     <meta name="description" content="Lerne die Spieler von mlo sports kennen.">
     <title>Unsere Spieler – mlo sports</title>
     <link rel="icon" type="image/png" href="./assets/favicon.png">
-    <link rel="stylesheet" href="./assets/site.css">
-    <script src="./assets/site.js" defer></script>
+    <link rel="stylesheet" href="./assets/site.css?v=24">
+    <script src="./assets/site.js?v=7" defer></script>
   </head>
   <body>
     <header class="site-header">
@@ -37,22 +37,20 @@
     </nav>
 
     <main>
-      <section class="page-intro shell">
-        <p class="eyebrow">mlo sports <span>·</span> KADER</p>
-        <div class="page-intro-row">
-          <h1>Unsere<br><span>Spieler.</span></h1>
-          <p>Jeder Weg ist anders. Lerne die Spieler kennen, die wir begleiten.</p>
+      <section class="page-intro page-intro--top shell player-page-intro">
+        <div class="player-intro-content">
+          <div class="page-intro-row">
+            <h1>Unsere <span>Spieler.</span></h1>
+          </div>
+          <label class="search-field">
+            <span class="visually-hidden">Suchen</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="player-search" type="search" placeholder="Suchen …" autocomplete="off">
+          </label>
         </div>
-        <label class="search-field">
-          <span class="visually-hidden">Spieler suchen</span>
-          <span aria-hidden="true">⌕</span>
-          <input id="player-search" type="search" placeholder="Spieler suchen …" autocomplete="off">
-          <span class="search-shortcut" aria-hidden="true">NAME · VEREIN</span>
-        </label>
       </section>
       <section class="section section-light player-section" aria-label="Spielerprofile">
         <div class="shell">
-          <p class="result-count" id="player-count" aria-live="polite"></p>
           <div class="player-grid" id="player-list" aria-live="polite">
             <p class="loading-note">Spielerprofile werden geladen …</p>
           </div>
@@ -65,7 +63,7 @@
         <img class="brand-logo" src="./assets/site-logo.png" alt="">
       </a>
       <p>© <span data-current-year></span> mlo sports</p>
-      <p class="site-credit">Website erstellt von <a href="https://niclasknecht.github.io/" target="_blank" rel="noopener noreferrer">Niclas Knecht</a></p>
+      <p class="site-credit">Webdesign by <a href="https://niclasknecht.github.io/" target="_blank" rel="noopener noreferrer">Niclas Knecht</a></p>
       <nav class="footer-socials" aria-label="Social Media">
         <a href="https://www.instagram.com/mlo_sports/" target="_blank" rel="noopener noreferrer">
           <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">

@@ -1,5 +1,13 @@
 {
-  "contactEmail": "",
-  "approvedPlayerImages": {},
+  "contactEmail": "info@mlosports.com",
+  "approvedPlayerImages": {
+    "747921": "./assets/player-photos/747921.png",
+    "1165822": "./assets/player-photos/1165822.jpg",
+    "1245734": "./assets/player-photos/1245734.jpeg",
+    "1562148": "./assets/player-photos/1562148.jpeg",
+    "1575307": "./assets/player-photos/1575307.jpeg",
+    "1597128": "./assets/player-photos/1597128.jpeg",
+    "1035767": "./assets/player-photos/1035767.png"
+  },
   "playerPlayingStyles": {}
 }

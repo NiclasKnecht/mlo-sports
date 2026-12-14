@@ -48,6 +48,12 @@ function formatHeight(value) {
   return Number.isFinite(value) ? `${value} cm` : "–";
 }
 
+function formatMarketValue(value) {
+  return Number.isFinite(value) && value > 0
+    ? `${new Intl.NumberFormat("de-DE").format(value)} €`
+    : null;
+}
+
 function getInitials(name) {
   return name.split(/\s+/).slice(0, 2).map((part) => part.charAt(0)).join("").toUpperCase();
 }
@@ -120,10 +126,9 @@ function makeContactAction(player, config) {
 }
 
 function playerFacts(player) {
-  const birthYear = player.dateOfBirth ? player.dateOfBirth.slice(0, 4) : null;
   const facts = [
     ["Alter", player.age ? `${player.age} Jahre` : "–"],
-    ["Geburtsjahr", birthYear || "–"],
+    ["Geburtsdatum", player.dateOfBirth ? formatDate(player.dateOfBirth) : "–"],
     ["Nationalität", player.citizenship?.join(", ") || "–"],
     ["Größe", formatHeight(player.height)],
     ["Fuß", player.foot || "–"],
@@ -131,7 +136,7 @@ function playerFacts(player) {
   return facts;
 }
 
-function makePlayerCard(player, index, config) {
+function makePlayerCard(player, config) {
   const card = makeElement("details", "player-card");
   const summary = document.createElement("summary");
   const avatar = makeElement("div", "player-avatar");
@@ -139,10 +144,13 @@ function makePlayerCard(player, index, config) {
   addPlayerPhoto(avatar, player, config);
 
   const description = makeElement("div", "player-summary");
-  description.append(makeElement("span", "player-index", `mlo · ${String(index + 1).padStart(2, "0")}`));
   description.append(makeElement("span", "player-name", player.name));
   description.append(makeElement("span", "player-club", player.club?.name || "Verein offen"));
   description.append(makeElement("span", "player-position", player.position?.main || "Position auf Anfrage"));
+  const marketValue = formatMarketValue(player.marketValue);
+  if (marketValue) {
+    description.append(makeElement("span", "player-market-value", `Marktwert: ${marketValue}`));
+  }
   summary.append(avatar, description);
   card.append(summary);
 
@@ -154,18 +162,18 @@ function makePlayerCard(player, index, config) {
     group.append(makeElement("dt", "", label), makeElement("dd", "", value));
     facts.append(group);
   });
-  const playingStyle = config?.playerPlayingStyles?.[player.id];
-  const hasPlayingStyle = typeof playingStyle === "string" && playingStyle.trim();
   inner.append(facts);
-  const style = makeElement("p", "player-playing-style");
-  style.append(
-    makeElement("strong", "", "Spielstil / Stärken: "),
-    document.createTextNode(
-      hasPlayingStyle ? playingStyle.trim() : "Noch nicht hinterlegt.",
-    ),
-  );
-  if (!hasPlayingStyle) style.classList.add("player-playing-style-empty");
-  inner.append(style);
+  const otherPositions = Array.isArray(player.position?.other)
+    ? player.position.other.filter(Boolean)
+    : [];
+  if (otherPositions.length) {
+    const positions = makeElement("p", "player-other-positions");
+    positions.append(
+      makeElement("strong", "", "Andere Positionen: "),
+      document.createTextNode(otherPositions.join(", ")),
+    );
+    inner.append(positions);
+  }
   const actions = makeElement("div", "player-actions");
   actions.append(makeContactAction(player, config), makeProfileLink(player));
   inner.append(actions);
@@ -196,14 +204,12 @@ function renderPlayerPage() {
   const list = document.querySelector("#player-list");
   if (!list) return;
   const search = document.querySelector("#player-search");
-  const count = document.querySelector("#player-count");
   Promise.all([readPlayers(), readConfig()])
     .then(([data, config]) => {
       const players = Array.isArray(data.de) ? [...data.de] : [];
-      for (let index = players.length - 1; index > 0; index -= 1) {
-        const randomIndex = Math.floor(Math.random() * (index + 1));
-        [players[index], players[randomIndex]] = [players[randomIndex], players[index]];
-      }
+      players.sort((left, right) =>
+        (Number(right.marketValue) || 0) - (Number(left.marketValue) || 0)
+      );
       const render = () => {
         const query = search.value.trim().toLocaleLowerCase("de");
         const filtered = players.filter((player) =>
@@ -211,19 +217,17 @@ function renderPlayerPage() {
             .filter(Boolean)
             .some((value) => value.toLocaleLowerCase("de").includes(query)),
         );
-        count.textContent = `${filtered.length} ${filtered.length === 1 ? "Spieler" : "Spieler"} im Kader`;
         list.replaceChildren();
         if (!filtered.length) {
           list.append(makeElement("p", "empty-note", "Keine passenden Spieler gefunden."));
           return;
         }
-        filtered.forEach((player, index) => list.append(makePlayerCard(player, index, config)));
+        filtered.forEach((player) => list.append(makePlayerCard(player, config)));
       };
       search.addEventListener("input", render);
       render();
     })
     .catch((error) => {
-      count.textContent = "";
       showPlayersError(list, error);
     });
 }
@@ -240,9 +244,22 @@ function latestRecentTransfer(player) {
   }) || null;
 }
 
-function makeTransferCard(player, transfer, index) {
+function makeTransferClubLogo(club) {
+  const clubId = String(club?.id ?? "");
+  const fallback = () => makeElement("span", "transfer-club-fallback", getInitials(club.name));
+  if (!/^\d+$/.test(clubId)) return fallback();
+
+  const logo = makeElement("img", "transfer-club-logo");
+  logo.src = `https://tmssl.akamaized.net/images/wappen/medium/${clubId}.png`;
+  logo.alt = "";
+  logo.loading = "lazy";
+  logo.addEventListener("error", () => logo.replaceWith(fallback()), { once: true });
+  return logo;
+}
+
+function makeTransferCard(player, transfer) {
   const card = makeElement("article", "transfer-card");
-  card.append(makeElement("span", "transfer-number", String(index + 1).padStart(2, "0")));
+  card.append(makeTransferClubLogo(transfer.clubTo));
   const info = document.createElement("div");
   info.append(
     makeElement("h3", "", player.name),
@@ -262,14 +279,14 @@ function renderRecentTransfers() {
         .map((player) => ({ player, transfer: latestRecentTransfer(player) }))
         .filter((entry) => entry.transfer)
         .sort((left, right) => right.transfer.date.localeCompare(left.transfer.date))
-        .slice(0, 4);
+        .slice(0, 6);
       container.replaceChildren();
       if (!transfers.length) {
         container.append(makeElement("p", "empty-note", "Aktuell sind keine neuen Transfers hinterlegt."));
         return;
       }
-      transfers.forEach(({ player, transfer }, index) =>
-        container.append(makeTransferCard(player, transfer, index)),
+      transfers.forEach(({ player, transfer }) =>
+        container.append(makeTransferCard(player, transfer)),
       );
     })
     .catch((error) => showPlayersError(container, error));
