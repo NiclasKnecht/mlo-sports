@@ -108,6 +108,7 @@ h1, h2, h3, .player-name { font-family: Catamaran, sans-serif; }
 .button-dark { background: var(--black); color: var(--white); }
 .button-dark:hover { background: #333; }
 .button-disabled { background: #e1e0dc; color: #757575; cursor: not-allowed; }
+.arrow-icon { width: 14px; height: 14px; flex: none; }
 
 .section { padding-block: 88px; }
 .section-light { background: var(--paper); color: var(--ink); }
@@ -190,6 +191,7 @@ h1, h2, h3, .player-name { font-family: Catamaran, sans-serif; }
 .service-list { border-top: 1px solid #d5d4d0; }
 .service-card { display: grid; grid-template-columns: 54px 1fr; gap: 20px; min-height: 132px; align-items: center; padding: 32px 0; border-bottom: 1px solid #d5d4d0; }
 .service-icon { display: grid; width: 44px; height: 44px; place-items: center; border-radius: 50%; background-color: #080808; color: #fff; font-size: 20px; -webkit-appearance: none; appearance: none; }
+.service-icon .arrow-icon { width: 18px; height: 18px; }
 .service-card h2 { margin: 0 0 10px; font-size: 26px; letter-spacing: -.04em; }
 .service-card p { max-width: none; margin: 0; color: #696969; font-size: 16px; line-height: 1.5; white-space: nowrap; }
 .service-index { justify-self: end; color: #777; font-size: 10px; }

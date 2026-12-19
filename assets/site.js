@@ -65,6 +65,22 @@ function makeElement(tag, className, text) {
   return element;
 }
 
+function makeArrowIcon() {
+  const icon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  icon.setAttribute("class", "arrow-icon");
+  icon.setAttribute("aria-hidden", "true");
+  icon.setAttribute("viewBox", "0 0 16 16");
+  icon.setAttribute("fill", "none");
+  const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  path.setAttribute("d", "M4 12 12 4M5 4h7v7");
+  path.setAttribute("stroke", "currentColor");
+  path.setAttribute("stroke-width", "1.5");
+  path.setAttribute("stroke-linecap", "round");
+  path.setAttribute("stroke-linejoin", "round");
+  icon.append(path);
+  return icon;
+}
+
 function approvedPhotoPath(playerId, config) {
   const path = config?.approvedPlayerImages?.[playerId];
   return typeof path === "string" && path.startsWith(IMAGE_ROOT) && !path.includes("..") ? path : "";
@@ -108,7 +124,7 @@ function makeProfileLink(player) {
   link.href = player.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
-  link.append(document.createTextNode(" ↗"));
+  link.append(makeArrowIcon());
   return link;
 }
 
