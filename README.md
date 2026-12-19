@@ -14,7 +14,7 @@ Then open `http://localhost:8000`.
 
 ## Player data
 
-The site reads the German profiles from `data/players.json`. Refresh profiles and transfer histories with the `transfermarkt-api` checkout and Python environment installed on your machine, for example:
+The site reads the German profiles from `data/players.json`. Refresh profiles and transfer histories with `transfermarkt-api` 5.x installed in your Python environment, for example:
 
 ```sh
 PYTHONPATH=../transfermarkt-api ../transfermarkt-api/.venv/bin/python tools/fetch_players.py
@@ -26,7 +26,7 @@ Each refresh replaces the selected language's current player list rather than ap
 
 ## GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` builds and deploys the site when changes are pushed to `main`. It also refreshes player data weekly (Sunday at 06:30 UTC) and when manually started from GitHub Actions; those runs install `transfermarkt-api`, fetch the current agency roster, update `data/players.json`, and commit it if it changed. If Transfermarkt blocks the request or no player IDs can be parsed, the refresh fails rather than writing an empty roster. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source.
+The workflow in `.github/workflows/pages.yml` builds and deploys the site when changes are pushed to `main`. It also refreshes player data weekly (Sunday at 06:30 UTC) and when manually started from GitHub Actions; those runs install `transfermarkt-api` 5.x, fetch the current agency roster, update `data/players.json`, and commit it if it changed. Push-triggered runs deploy the checked-in data without refreshing it. If Transfermarkt blocks the request or no player IDs can be parsed, the refresh fails rather than writing an empty roster. In the repository's **Settings → Pages**, select **GitHub Actions** as the deployment source.
 
 The build publishes only the six HTML pages, `assets/`, and `data/`; it does not publish the concept PDF or the player-ID input file.
 

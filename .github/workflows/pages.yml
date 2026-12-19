@@ -31,7 +31,7 @@ jobs:
           python-version: "3.12"
       - name: Install Transfermarkt API
         if: github.event_name != 'push'
-        run: python -m pip install transfermarkt-api
+        run: python -m pip install "transfermarkt-api>=5,<6"
       - name: Refresh player data
         if: github.event_name != 'push'
         run: python tools/fetch_players.py

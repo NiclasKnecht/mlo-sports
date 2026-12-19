@@ -12,12 +12,35 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 
+import httpx
 from transfermarkt_api import Transfermarkt, TransfermarktError
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 PLAYER_ID_PATTERN = re.compile(r"^\d+$")
 PLAYER_PROFILE_LINK_PATTERN = re.compile(r"/profil/spieler/(\d+)(?:/|$)")
 AGENCY_URL = "https://www.transfermarkt.com/mlo-sports/beraterfirma/berater/16213"
+ACCEPT_LANGUAGES = {
+    "de": "de-DE,de;q=0.9",
+    "en": "en-US,en;q=0.9",
+}
+
+
+class LanguageTransport(httpx.AsyncBaseTransport):
+    """Set the display language for Transfermarkt's JSON API responses."""
+
+    def __init__(self, language: str) -> None:
+        try:
+            self._accept_language = ACCEPT_LANGUAGES[language]
+        except KeyError as error:
+            raise ValueError(f"Unsupported language: {language}") from error
+        self._transport = httpx.AsyncHTTPTransport()
+
+    async def handle_async_request(self, request: httpx.Request) -> httpx.Response:
+        request.headers["Accept-Language"] = self._accept_language
+        return await self._transport.handle_async_request(request)
+
+    async def aclose(self) -> None:
+        await self._transport.aclose()
 
 
 class AgencyPageParser(HTMLParser):
@@ -118,11 +141,16 @@ def read_player_ids(path: Path) -> list[str]:
 
 async def fetch_players(player_ids: list[str], language: str) -> list[dict]:
     """Fetch complete player profiles using the requested Transfermarkt language."""
-    async with Transfermarkt(language=language) as transfermarkt:
+    async with Transfermarkt(transport=LanguageTransport(language)) as transfermarkt:
         players = []
         for player_id in player_ids:
             profile = await transfermarkt.player_profile(player_id)
             player = profile.model_dump(mode="json", by_alias=True)
+            profile_url = urlsplit(player["url"])
+            if language == "de" and profile_url.netloc == "www.transfermarkt.com":
+                player["url"] = profile_url._replace(
+                    netloc="www.transfermarkt.de"
+                ).geturl()
             transfer_history = await transfermarkt.player_transfers(player_id)
             player["transferHistory"] = transfer_history.model_dump(
                 mode="json", by_alias=True
